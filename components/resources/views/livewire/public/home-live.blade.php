@@ -1510,7 +1510,8 @@
       <!-- Bottom Bar -->
       <div class="footer-bottom-bar">
         <div>
-          © {{ date('Y') }} {{ __('FXN SEO. All rights reserved.') }}
+          <x-public.business-details />
+          <div style="margin-top: 0.75em;">© {{ date('Y') }} {{ __('FXN SEO. All rights reserved.') }} {{ __('Operated by FXN Holdings, a business registered in Australia.') }}</div>
         </div>
         <div style="display: flex; gap: 20px;">
           <a href="{{ localization()->getLocalizedURL(app()->getLocale(), '/privacy-policy') }}">{{ __('Privacy') }}</a>

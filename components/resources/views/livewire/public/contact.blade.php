@@ -115,6 +115,16 @@
               <span class="channel-text">{{ __('Within 1–2 business days') }}</span>
             </div>
           </div>
+
+          <div class="channel-item">
+            <div class="channel-icon">
+              <i class="fas fa-building"></i>
+            </div>
+            <div class="channel-info">
+              <span class="channel-label">{{ __('Business Details') }}</span>
+              <x-public.business-details />
+            </div>
+          </div>
         </div>
 
         <!-- Helpful Quick Links Box inside the card -->

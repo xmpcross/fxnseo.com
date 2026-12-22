@@ -85,7 +85,8 @@
     <!-- Bottom Bar -->
     <div class="footer-bottom-bar">
       <div>
-        © {{ date('Y') }} {{ config('app.name') }}. {{ __('All rights reserved.') }}
+        <x-public.business-details />
+        <div style="margin-top: 0.75em;">© {{ date('Y') }} {{ config('app.name') }}. {{ __('Operated by FXN Holdings, a business registered in Australia.') }} {{ __('All rights reserved.') }}</div>
       </div>
       <div class="footer-bottom-links">
         <a href="{{ localization()->getLocalizedURL(app()->getLocale(), '/privacy-policy') }}">{{ __('Privacy') }}</a>
