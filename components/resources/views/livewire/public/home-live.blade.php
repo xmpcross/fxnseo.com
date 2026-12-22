@@ -1611,8 +1611,6 @@
       }
     }
 
-    // FAQ Accordion Toggle
-    }
   </script>
 </body>
 </html>
